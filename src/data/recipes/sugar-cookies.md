@@ -1,0 +1,53 @@
+---
+title: "Sugar Cookies with Icing"
+servings: "40 Cookies"
+prep_time: "1 hour"
+rest_time: "2-3 hours"
+cook_time: "8-10 minutes"
+total_time: "3h 10m"
+tags:
+  - "Oven"
+  - "Dessert"
+  - "American"
+ingredient_groups:
+  - name: "Cookie Dough"
+    items:
+      - amount: "226g"
+        name: "unsalted butter, softened"
+      - amount: "200g"
+        name: "granulated sugar"
+      - amount: "1 1/2 tsp"
+        name: "vanilla extract"
+      - amount: "1"
+        name: "large egg"
+      - amount: "315g"
+        name: "all-purpose flour"
+      - amount: "3/4 tsp"
+        name: "baking powder"
+      - amount: "3/4 tsp"
+        name: "table salt"
+  - name: "Icing"
+    items:
+      - amount: "375g"
+        name: "powdered sugar, weighed before sifting"
+      - amount: "3-4 tbsp"
+        name: "milk"
+      - amount: "2 tbsp"
+        name: "light corn syrup"
+      - amount: "1/2 tsp"
+        name: "vanilla extract"
+      - name: "gel food coloring (optional)"
+      - name: "candies or sprinkles (optional)"
+directions:
+  - "Cream the butter and sugar with a mixer, then beat in the egg and vanilla."
+  - "Whisk the flour, baking powder, and salt separately. Mix into the butter mixture a little at a time until smooth."
+  - "Flatten the dough into two disks, wrap tightly, and refrigerate for 2-3 hours or up to 5 days."
+  - "Heat the oven to 350°F (175°C). Line a baking sheet with parchment."
+  - "Roll each disk on a floured surface to 1/8 inch for crisp cookies or 1/4 inch for soft cookies. If the dough cracks, let it warm for 10-15 minutes."
+  - "Cut with 3-inch cutters, reroll the scraps, and space the cookies at least 1 inch apart. For a simple finish, add sanding sugar before baking."
+  - "Bake 8-10 minutes, until the edges are pale gold. Cool completely on the pan."
+  - "Stir the sifted powdered sugar, corn syrup, vanilla, and 2 tbsp milk per batch. Add milk a teaspoon at a time until pipeable. Add powdered sugar if it runs."
+  - "Tint the icing if desired, then pipe it onto cooled cookies and add decorations. Let the icing set before stacking, allowing several hours."
+---
+
+Adapted from [Sam Merritt at Sugar Spun Run](https://sugarspunrun.com/easy-sugar-cookie-recipe/).
